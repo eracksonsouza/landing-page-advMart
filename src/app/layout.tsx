@@ -3,7 +3,7 @@ import "./globals.css";
 import { Header } from "@/components/Header";
 
 export const metadata = {
-  title: "Landing Page - Advogados",
+  title: "Escritório de Advocacia",
   description: "Escritório de advocacia - landing page",
 };
 
